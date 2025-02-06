@@ -8,7 +8,7 @@
 ## Setup Instructions
 1. Clone the repository: 
 
-git clone git@gitlab.com:project-portfolio-optimazation/portfolio-optimization-using-optimization-techniques.git
+git clone https://github.com/Francis-Ngoma/Portfolio-optimization-using-optimization-techniques.git
 
 cd portfolio-optimization-using-optimization-techniques
 
